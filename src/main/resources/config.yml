@@ -1,0 +1,113 @@
+# Arena configuration: worlds used for matches, player spawn points, and hazards
+arena:
+  # Worlds where arena matches can be hosted
+  worlds:
+    - arena
+    - arena1
+    - arena2
+    - arena3
+  # Spawn points for players entering the arena
+  spawnpoints:
+    - x: 131
+      y: 23
+      z: 297
+      yaw: -90
+      pitch: 0
+    - x: 221
+      y: 23
+      z: 296
+      yaw: 90
+      pitch: 0
+  # Ravager mob wave behavior
+  ravagers:
+    wave-size: 3
+    respawn-seconds: 30
+    spawnpoints:
+      - x: 177
+        y: 23
+        z: 285
+        yaw: 0
+        pitch: 0
+      - x: 177
+        y: 23
+        z: 297
+        yaw: 0
+        pitch: 0
+      - x: 177
+        y: 23
+        z: 309
+        yaw: 0
+        pitch: 0
+  # Sand collapse event that triggers during matches
+  sand-collapse:
+    center:
+      x: 177
+      y: 23
+      z: 297
+    outer-radius-x: 55
+    outer-radius-z: 32
+    inner-radius-x: 6
+    inner-radius-z: 6
+    lava-depth: 5
+    layer-delay-ticks: 40
+
+# Timing for lobby kit selection and combat
+durations:
+  kit-selection-seconds: 60 # Base kit selection window (1 minute); drops to 5s when both players are ready
+  fight-seconds: 60
+
+# Elo matchmaking parameters and reward scaling
+elo:
+  default: 1000
+  k-factor: 32
+  matchmaking:
+    start-range: 32
+    range-step: 16
+    expand-every-seconds: 15
+    max-range: 400
+  rewards:
+    scale-per-100-diff: 0.15
+    max-multiplier: 2.5
+
+# Kit catalog players can choose from
+kits:
+  retiarius:
+    name: "&bRetiarius"
+    icon: TRIDENT
+    description:
+      - "Speed I, Net toss (root/slow)"
+  secutor:
+    name: "&eSecutor"
+    icon: IRON_SWORD
+    description:
+      - "Dash + bonus hit, net resistance"
+  murmillo:
+    name: "&6Murmillo"
+    icon: SHIELD
+    description:
+      - "Projectile resistance, kick"
+  dimachaerus:
+    name: "&cDimachaerus"
+    icon: STONE_SWORD
+    description:
+      - "Combo bonus, flurry"
+  thraex:
+    name: "&aThraex"
+    icon: GOLDEN_SWORD
+    description:
+      - "Bleed procs, shield bash"
+  veles:
+    name: "&7Veles"
+    icon: SNOWBALL
+    description:
+      - "3x javelins with slow"
+  hoplomachus:
+    name: "&9Hoplomachus"
+    icon: NETHERITE_HELMET
+    description:
+      - "Tanky, turtle stance"
+  sagittarius:
+    name: "&dSagittarius"
+    icon: BOW
+    description:
+      - "Ranged DPS, aimed shot"

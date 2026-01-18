@@ -1,0 +1,14 @@
+name: gladiators
+version: '1.0.1'
+main: me.aic1x.gladiators.Gladiators
+api-version: '1.21'
+authors: [ aic1x ]
+description: Compete in ancient gladiator duels
+
+commands:
+  gladiators:
+    description: Join ranked or normal queues and view Elo.
+    usage: /<command> <ranked|normal|elo|leavequeue>
+  leavequeue:
+    description: Leave your current queue.
+    usage: /<command>
